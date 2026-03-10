@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Fake Internship Detector</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+background:radial-gradient(circle at center,#0a0f1c,#020409);
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+}
+
+/* Galaxy stars */
+
+/* Galaxy stars + tiny shining stars */
+
+/* Bright Galaxy Stars */
+
+/* Big + many moving stars */
+
+body::before{
+content:"";
+position:absolute;
+width:200%;
+height:200%;
+
+background-image:
+
+/* BIG stars */
+radial-gradient(4px 4px at 5% 10%, #ffffff, transparent),
+radial-gradient(4px 4px at 20% 30%, #00ffff, transparent),
+radial-gradient(4px 4px at 40% 20%, #ff00ff, transparent),
+radial-gradient(4px 4px at 60% 40%, #00ffcc, transparent),
+radial-gradient(4px 4px at 80% 10%, #ffffff, transparent),
+radial-gradient(4px 4px at 90% 60%, #00ffff, transparent),
+
+/* MEDIUM stars filling background */
+radial-gradient(2.5px 2.5px at 10% 70%, #ffffff, transparent),
+radial-gradient(2.5px 2.5px at 30% 80%, #00ffff, transparent),
+radial-gradient(2.5px 2.5px at 50% 75%, #ffffff, transparent),
+radial-gradient(2.5px 2.5px at 70% 85%, #ff00ff, transparent),
+radial-gradient(2.5px 2.5px at 85% 75%, #00ffcc, transparent),
+
+radial-gradient(2.5px 2.5px at 15% 50%, #ffffff, transparent),
+radial-gradient(2.5px 2.5px at 35% 55%, #00ffff, transparent),
+radial-gradient(2.5px 2.5px at 55% 60%, #ffffff, transparent),
+radial-gradient(2.5px 2.5px at 75% 50%, #ff00ff, transparent),
+radial-gradient(2.5px 2.5px at 95% 55%, #00ffcc, transparent),
+
+radial-gradient(2.5px 2.5px at 10% 30%, #ffffff, transparent),
+radial-gradient(2.5px 2.5px at 30% 25%, #00ffff, transparent),
+radial-gradient(2.5px 2.5px at 50% 35%, #ffffff, transparent),
+radial-gradient(2.5px 2.5px at 70% 30%, #ff00ff, transparent),
+radial-gradient(2.5px 2.5px at 90% 35%, #00ffcc, transparent);
+
+
+
+animation:starsMove 120s linear infinite;
+opacity:0.95;
+}
+
+@keyframes starsMove{
+0%{
+transform:translateY(0) translateX(0);
+}
+50%{
+transform:translateY(-80px) translateX(-40px);
+}
+100%{
+transform:translateY(-160px) translateX(-80px);
+}
+}
+
+@keyframes starsMove{
+from{transform:translateY(0);}
+to{transform:translateY(-200px);}
+}
+
+/* Smoke waves */
+
+.smoke{
+position:absolute;
+width:1200px;
+height:400px;
+background:radial-gradient(circle, rgba(0,255,255,0.15), transparent 70%);
+filter:blur(60px);
+animation:smokeMove 18s ease-in-out infinite;
+z-index:1;
+}
+
+.smoke1{
+top:30%;
+left:-200px;
+}
+
+.smoke2{
+bottom:20%;
+right:-200px;
+animation-delay:6s;
+}
+
+@keyframes smokeMove{
+
+0%{transform:translateX(-50px) scale(1);}
+50%{transform:translateX(50px) scale(1.2);}
+100%{transform:translateX(-50px) scale(1);}
+
+}
+
+/* Rotating Ball */
+
+.circle{
+position:absolute;
+border-radius:50%;
+border:2px solid rgba(0,255,255,0.2);
+animation:spin 20s linear infinite;
+z-index:2;
+}
+
+.circle1{
+width:600px;
+height:600px;
+border-top:2px solid #00ffff;
+border-bottom:2px solid #00ffff;
+}
+
+.circle2{
+width:450px;
+height:450px;
+border-left:2px solid #ff00ff;
+border-right:2px solid #ff00ff;
+animation-direction:reverse;
+}
+
+.circle3{
+width:300px;
+height:300px;
+border-top:2px solid #00ffcc;
+border-bottom:2px solid #00ffcc;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* Main container */
+.container{
+position:relative;
+z-index:5;
+width:520px;
+padding:35px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border-radius:15px;
+box-shadow:0 0 40px rgba(0,255,255,0.2);
+text-align:center;
+}
+
+/* Title */
+
+.title{
+font-size:34px;
+font-weight:bold;
+background:linear-gradient(90deg,#00ffff,#00ffcc,#ff00ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:10px;
+}
+
+.subtitle{
+color:#ccc;
+margin-bottom:25px;
+}
+
+/* Upload */
+
+.upload{
+border:2px dashed rgba(255,255,255,0.3);
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.upload:hover{
+background:rgba(255,255,255,0.05);
+}
+
+input[type=file]{
+color:white;
+}
+
+/* Button */
+
+button{
+background:linear-gradient(45deg,#00ffff,#ff00ff);
+border:none;
+padding:12px 28px;
+border-radius:8px;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 15px #00ffff;
+}
+
+/* Result */
+
+.result{
+margin-top:20px;
+background:rgba(0,0,0,0.4);
+padding:15px;
+border-radius:10px;
+}
+
+ul{
+text-align:left;
+}
+
+.footer{
+margin-top:15px;
+font-size:12px;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Smoke -->
+<div class="smoke smoke1"></div>
+<div class="smoke smoke2"></div>
+
+<!-- Rotating ball -->
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+
+<div class="container">
+
+<div class="title">
+AI Fake Internship Detector
+</div>
+
+<div class="subtitle">
+Detect fake internship posters using intelligent AI analysis
+</div>
+
+<form method="POST" enctype="multipart/form-data">
+
+<div class="upload">
+Select Poster
+<br><br>
+<input type="file" name="poster" required>
+</div>
+
+<button type="submit">Analyze Poster</button>
+
+</form>
+
+{% if result %}
+
+<div class="result">
+
+<h2>Result: {{ result }}</h2>
+
+<h3>Reasons</h3>
+
+<ul>
+{% for r in reasons %}
+<li>{{ r }}</li>
+{% endfor %}
+</ul>
+
+<h3>Extracted Text</h3>
+<p>{{ text }}</p>
+
+</div>
+
+{% endif %}
+
+<div class="footer">
+AI Security Project • Internship Scam Detection
+</div>
+
+</div>
+
+</body>
+</html>
